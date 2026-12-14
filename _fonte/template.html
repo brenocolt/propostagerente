@@ -355,8 +355,8 @@ const SEC = {
     frase: 'Toda demanda de CIEP e de CIT segue o mesmo ciclo, com método, registros mínimos e foco no resultado.',
     kpis: [['5', 'etapas do ciclo ligadas às áreas de foco do PMBOK'], ['3', 'portes: 3, 6 ou 10 a 12 semanas'], ['1 pág.', 'de termo de abertura: sem termo, não começa'], ['4', 'ondas de implantação do método']] },
   '2.2': { short: 'Pilar Estruturação', title: 'Estruturação', icon: 'boxes',
-    frase: 'CIEP constrói escopos e CIT constrói ferramentas, cada um com etapas, prazos e métricas próprias.',
-    kpis: [['6', 'etapas fixas na construção de escopo'], ['2 sem', 'por rodada na construção de ferramenta'], ['70%', 'de aderência: abaixo disso, o motivo decide'], ['3', 'treinamentos para toda nova versão']] },
+    frase: 'CIEP constrói escopos com etapas, prazos e métricas claras, e a gestão de prazo vale para CIEP e CIT.',
+    kpis: [['6', 'etapas fixas na construção de escopo'], ['5 dias', 'úteis para aprovação na validação'], ['70%', 'de aderência: abaixo disso, o motivo decide'], ['3', 'treinamentos para toda nova versão']] },
   '2.3': { short: 'Pilar Pessoas e Cultura', title: 'Pessoas e Cultura', icon: 'users',
     frase: 'Uma equipe que sabe quem lidera, aprende com mentor, passa o bastão e é reconhecida pelo resultado.',
     kpis: [['3', 'níveis: Júnior, Pleno e Sênior'], ['6', 'critérios na rubrica pública'], ['4 sem', 'de trilha de onboarding com mentor'], ['5', 'passos em toda passagem de bastão']] },
@@ -384,13 +384,12 @@ const GIST = {
   '2.1.5': 'O rigor cresce com o porte, e a retrospectiva de cada batalha revisa o próprio método.',
   '2.1.6': 'Uma regra para pedidos de mudança e nenhuma ferramenta encerrada sem dono, manual e critério de desativação.',
   '2.1.7': 'Duas capacitações em janeiro e quatro ondas, do kit mínimo à comparação com a linha de base.',
-  '2.2': 'Os dois processos produtivos da Inovação e o que vale para ambos.',
+  '2.2': 'O processo produtivo de CIEP e a gestão de prazo para CIEP e CIT.',
   '2.2.1': 'Escopos a atacar vêm do Comercial, do gatilho de aderência e do Funil, com limite de escopos em construção.',
   '2.2.2': 'Diagnóstico 15%, pesquisa 20%, construção 40%, validação 15%, repasse 10% e acompanhamento.',
   '2.2.3': 'Atraso avisado recebe apoio; atraso sem aviso gera conversa e plano de recuperação.',
   '2.2.4': 'Uma métrica nova mostra quanto do escopo é aplicado e indica o que fazer quando fica abaixo de 70%.',
   '2.2.5': 'Toda nova versão chega em três treinamentos: Comercial, gerentes e consultores.',
-  '2.2.6': 'Ferramentas em rodadas de duas semanas testadas pelo validador, com critério de pronto e decisão de manter, melhorar ou desativar.',
   '2.3': 'Como o pilar organiza, desenvolve e engaja a equipe.',
   '2.3.1': 'Júnior, Pleno e Sênior por uma rubrica pública, sem mexer na avaliação de desempenho; pontuação e nível são privados.',
   '2.3.2': 'Trilha de quatro semanas com mentor e meta de média 4 em 30 e 60 dias.',
@@ -414,7 +413,7 @@ const GIST = {
   '2.7': 'O plano mês a mês, com responsável e entregável para cada ação.',
   '2.8': 'O que se mede, com que meta e onde os resultados são apresentados.'
 };
-const NEW = new Set(['2.2.6']);
+const NEW = new Set();
 const ORDER = ['2.1', '2.2', '2.3', '2.4', '2.5', '2.6', '2.7', '2.8'];
 const GLOSS = [
   ['CIEP', 'Subnúcleo da Inovação que cria e reformula os escopos (metodologia) da Produtiva.', /\bCIEP\b/],
@@ -458,7 +457,6 @@ function home() {
     ['Cada demanda é conduzida de um jeito, sem termo de abertura, critério de encerramento nem registro do que se aprendeu.', '2.1.4', 'Registros mínimos'],
     ['O atraso não tem tratamento que identifique a causa e apoie a recuperação.', '2.2.3', 'Gestão de prazo'],
     ['Faróis, NPS e CSAT já existem, mas não se mede quanto de um escopo é de fato aplicado nos projetos.', '2.2.4', 'Aderência ao escopo'],
-    ['Ferramentas de CIT são construídas sem etapas, critério de pronto nem dono depois da entrega.', '2.2.6', 'Processo produtivo de CIT'],
     ['Não há diálogo estruturado com o Comercial nem registro de escopos ofertados, perdidos ou pedidos sem atendimento.', '2.4.1', 'Registro no Monday'],
     ['Projetos a distância já foram feitos, mas sem regra, roteiro, cuidado com os dados nem medição, e clientes de fora de Natal ficam fora do alcance.', '2.5.2', 'Consultoria online'],
     ['Não há onboarding nem transição quando um consultor sai, e a experiência acumulada não vira liderança ou mentoria.', '2.3.2', 'Onboarding com mentor']];
@@ -527,10 +525,9 @@ function home() {
 
 function visual(k) {
   if (k === '2.1') return `<div class="card visual"><span class="label">Ciclo de inovação → áreas de foco do PMBOK 8</span><div class="cycle">${[['Idealização', 'Iniciação'], ['Planejamento', 'Planejamento'], ['Construção', 'Execução'], ['Implementação', 'Encerramento'], ['Acompanhamento', 'Monitoramento']].map(c => `<div><b>${c[0]}</b><span>${c[1].toUpperCase()}</span></div>`).join('')}</div></div>`;
-  if (k === '2.2') return `<div class="card visual"><span class="label">Dois processos produtivos</span>
+  if (k === '2.2') return `<div class="card visual"><span class="label">Processo produtivo de CIEP · 5 etapas até o repasse + acompanhamento</span>
     <div class="lane"><b>CIEP</b><div class="segs">${[['Diagnóstico', 15, '#001A41'], ['Pesquisa', 20, '#2F6C8C'], ['Construção', 40, '#3A87AD'], ['Validação', 15, '#4BA3C7'], ['Repasse', 10, '#28495D']].map(s => `<div style="flex:${s[1]};background:${s[2]}">${s[0]}<small>${s[1]}% do prazo</small></div>`).join('')}</div></div>
-    <div class="lane"><b>CIT</b><div class="segs">${[['Diagnóstico', 1, '#001A41', '1 semana'], ['Rodada', 2, '#3A87AD', '2 sem · validador testa'], ['Rodada', 2, '#3A87AD', '2 sem · validador testa'], ['Entrega', 1, '#28495D', 'dono e repasse']].map(s => `<div style="flex:${s[1]};background:${s[2]}">${s[0]}<small>${s[3]}</small></div>`).join('')}</div></div>
-    <div class="meta" style="margin:0">${I('spark')}Exemplo de CIT: demanda média, 6 semanas. Pequena tem 1 rodada; grande, 4.</div></div>`;
+    <div class="meta" style="margin:0">${I('spark')}Após o repasse, o acompanhamento mede aderência e indicadores nos dois primeiros projetos.</div></div>`;
   if (k === '2.3') return `<div class="card visual"><span class="label">Senioridade na Inovação · rubrica de 6 a 18 pontos</span><div class="levels"><div style="background:#4BA3C7;min-height:70px"><b>Júnior</b><span>nível de entrada</span></div><div style="background:#2F6C8C;min-height:100px"><b>Pleno</b><span>11+ pontos · lidera P e M</span></div><div style="background:#001A41;min-height:130px"><b>Sênior</b><span>15+ pontos · lidera e é mentor</span></div></div><div class="meta" style="margin-top:10px">${I('alert')}A rubrica é pública; pontuação e nível são privados.</div></div>`;
   if (k === '2.4') return `<div class="card visual okr"><span class="label">Exemplo de OKR para a Batalha 1 · ponto de partida para a oficina</span><div class="obj">Transformar o portfólio da Produtiva em soluções que comprovam resultado e chegam a pequenos negócios de fora de Natal.</div><ol><li><i>KR1</i><span><b>Ativos documentados:</b> 100% dos escopos com versão e lista de aderência, e 100% das ferramentas com dono, até 31/01.</span></li><li><i>KR2</i><span><b>Resultado medido no cliente:</b> aderência medida em 90% dos projetos encerrados em fevereiro e março.</span></li><li><i>KR3</i><span><b>Online com tecnologia:</b> 2 escopos aprovados para o online, cada um com automação de gestão, até 31/03.</span></li></ol></div>`;
   if (k === '2.5') return `<div class="card visual"><span class="label">Ficha de potencial online · 8 critérios de 1 a 3</span><div class="ficha"><div style="background:#d1fae5;color:#065f46"><b>20+ pontos</b>pronto para o online</div><div style="background:#fef3c7;color:#92400e"><b>15 a 19</b>entra com adaptação</div><div style="background:#fee2e2;color:#991b1b"><b>14 ou menos</b>fica fora no início</div></div><div class="pills"><span class="pill">Planejamento Estratégico</span><span class="pill">Planejamento Financeiro</span><span class="pill">hipótese: prontos</span></div></div>`;

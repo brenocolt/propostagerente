@@ -23,7 +23,7 @@
 "paras": [
 [
 "",
-"A proposta tem uma base metodológica e quatro pilares. A base (seção 2.1) faz toda demanda de CIEP e CIT seguir o mesmo ciclo, com foco no resultado, a partir do PMBOK 8 adaptado. A Estruturação (2.2) dá às demandas de CIEP e de CIT etapas, prazos e métricas; Pessoas e Cultura (2.3) desenvolve, organiza e engaja a equipe; o Alinhamento Estratégico (2.4) faz a inovação nascer de metas e de dados do Comercial; e a Expansão (2.5) leva a inovação ao Sucesso do Cliente e estrutura a consultoria online de CIEP. As seções 2.6 a 2.8 tratam da gestão da mudança, do plano de implantação e dos indicadores. Cada seção traz aqui o essencial; a versão integral, com a mesma numeração, está no Caderno de Aprofundamento, dividido em um arquivo por seção e com o link no início de cada uma, e os modelos estão nos anexos visuais."
+"A proposta tem uma base metodológica e quatro pilares. A base (seção 2.1) faz toda demanda de CIEP e CIT seguir o mesmo ciclo, com foco no resultado, a partir do PMBOK 8 adaptado. A Estruturação (2.2) dá à construção de escopos em CIEP etapas, prazos e métricas e define a gestão de prazo para CIEP e CIT; Pessoas e Cultura (2.3) desenvolve, organiza e engaja a equipe; o Alinhamento Estratégico (2.4) faz a inovação nascer de metas e de dados do Comercial; e a Expansão (2.5) leva a inovação ao Sucesso do Cliente e estrutura a consultoria online de CIEP. As seções 2.6 a 2.8 tratam da gestão da mudança, do plano de implantação e dos indicadores. Cada seção traz aqui o essencial; a versão integral, com a mesma numeração, está no Caderno de Aprofundamento, dividido em um arquivo por seção e com o link no início de cada uma, e os modelos estão nos anexos visuais."
 ]
 ]
 },
@@ -160,15 +160,6 @@
 [
 "",
 "Todo escopo novo ou reformulado chega à empresa em três momentos, conduzidos pelos consultores que o construíram, com o Gerente de Inovação. O treinamento do Comercial, presencial, de 60 minutos e gravado, acontece na semana anterior ao lançamento, com resumo do escopo, roteiro de abordagem e matriz de objeções, e a nova versão só é ofertada depois dele. O repasse para os gerentes, online, de 60 minutos e obrigatório, acontece na semana do lançamento para dar visibilidade e alinhar a mensagem. O treinamento dos consultores, prático, de cerca de 90 minutos e obrigatório, acontece antes do primeiro projeto vendido, com passo a passo aplicado a um caso. Ao fim, cada participante avalia de 1 a 5 o próprio preparo; média abaixo de 3,5 gera uma sessão extra de dúvidas. O sucesso da versão é avaliado após dois projetos, comparando aderência, NPS, CSAT e faróis com a versão anterior."
-]
-]
-},
-"2.2.6": {
-"title": "Processo produtivo de CIT",
-"paras": [
-[
-"",
-"As demandas de CIT saem dos problemas do CS, levantados na segunda semana de cada batalha (seção 2.5.1), dos pedidos de gerentes de projetos e do Comercial no Funil de Inovação, da automação embutida em escopos de CIEP e dos GTs de Operações, sempre pelo filtro; como manter uma ferramenta vale 1 ponto de carga, cada ferramenta nova reduz a capacidade de construir, e desativar o que não é usado a devolve. A construção é adaptativa. No diagnóstico, na primeira semana, o líder alinha com o validador o problema e a lista de funcionalidades em ordem de prioridade, confere os dados e acessos que a ferramenta usa e começa a medir a linha de base. Seguem rodadas de duas semanas (uma na demanda pequena, duas na média e quatro na grande), cada uma encerrada com uma versão que o validador testa em um caso real; o que ele pede entra na lista e, se couber no termo, na rodada seguinte. Uma versão só está pronta se roda com dados reais, avisa falhas no Slack, está em contas da Produtiva e tem manual atualizado. Na entrega, o validador aceita com nota, são registrados o dono da manutenção, o manual e o critério de desativação, e quem vai usar recebe um repasse online de 30 minutos, gravado, com a pergunta de preparo. Após duas semanas de uso, as horas economizadas são comparadas com a linha de base; depois, o dono acompanha uso e falhas todo mês, e na retrospectiva cada ferramenta é mantida, melhorada por uma demanda pequena ou desativada."
 ]
 ]
 },
@@ -376,7 +367,6 @@
 "2.2.3",
 "2.2.4",
 "2.2.5",
-"2.2.6",
 "2.3",
 "2.3.1",
 "2.3.2",
@@ -586,7 +576,7 @@
 [
 "p",
 "",
-"Este pilar aplica o método aos dois processos produtivos da Inovação: a construção de escopos em CIEP, em abordagem preditiva (seções 2.2.1, 2.2.2, 2.2.4 e 2.2.5), e a construção de ferramentas em CIT, em abordagem adaptativa (seção 2.2.6), para que cada escopo e cada ferramenta sejam construídos, versionados, repassados e medidos com regras claras. A gestão de prazo (seção 2.2.3) vale para as duas equipes."
+"Este pilar aplica o método ao processo produtivo de CIEP, na construção de escopos em abordagem preditiva (seções 2.2.1, 2.2.2, 2.2.4 e 2.2.5), para que cada escopo seja construído, versionado, repassado e medido com regras claras. A gestão de prazo (seção 2.2.3) vale para CIEP e CIT."
 ]
 ]
 },
@@ -697,57 +687,6 @@
 "p",
 "Medição.",
 "Ao fim dos treinamentos do Comercial e dos consultores, cada participante responde: de 1 a 5, quão preparado me sinto para vender ou aplicar a nova versão? Se a média ficar abaixo de 3,5, há uma sessão de dúvidas de 30 minutos antes do primeiro projeto. O sucesso da versão é avaliado após dois projetos, comparando aderência, NPS, CSAT e faróis com a versão anterior."
-]
-]
-},
-{
-"id": "2.2.6",
-"title": "Processo produtivo de CIT",
-"blocks": [
-[
-"p",
-"",
-"CIT constrói as ferramentas da Inovação: automações, agentes de IA e sistemas que tiram trabalho manual dos projetos, do CS e do Comercial. Como o resultado é testado em uso, e não em documento, o processo segue a abordagem adaptativa da seção 2.1.3, com as mesmas regras de termo, status, mudança e encerramento de qualquer demanda."
-],
-[
-"p",
-"Origem e capacidade.",
-"As demandas de CIT saem de quatro fontes: os problemas do CS, levantados e pontuados na segunda semana de cada batalha (seção 2.5.1); os pedidos de gerentes de projetos e do Comercial registrados no Funil de Inovação; a automação embutida em escopos de CIEP, que segue a abordagem híbrida; e os GTs de Operações, com prioridade definida pelo Gerente de Operações (seção 2.4.4). Toda demanda passa pelo filtro (seção 2.4.3). O limite de CIT é dado pelos pontos de carga da matriz de alocação: como manter uma ferramenta em operação vale 1 ponto, cada ferramenta nova reduz a capacidade de construir as próximas, e desativar o que não é usado devolve essa capacidade à equipe."
-],
-[
-"p",
-"Diagnóstico.",
-"Na primeira semana, o consultor líder conversa por 15 minutos com o validador para registrar o problema e o critério de aceite e monta com ele a lista de funcionalidades da ferramenta, em ordem de prioridade, separando o que é essencial do que é desejável. Confere também os dados e os acessos: quais dados a ferramenta usa, se há dados de clientes e se todas as contas (n8n, Neon, Vercel e assistentes de IA) são da Produtiva, seguindo as regras de uso de IA e a LGPD. Começa ainda a medição da linha de base, em geral o tempo da tarefa que a ferramenta vai substituir, registrado por quem a executa durante duas semanas, em paralelo à primeira rodada (seção 2.1.2). A etapa termina com o termo aprovado."
-],
-[
-"p",
-"Rodadas.",
-"A construção acontece em rodadas de duas semanas: uma na demanda pequena, duas na média e quatro na grande, que, somadas ao diagnóstico e à entrega, cabem nos prazos de 3, 6 e 10 a 12 semanas. No início de cada rodada, o líder e os consultores escolhem os itens do topo da lista que cabem nas duas semanas e os registram no Monday. A construção é feita em ambiente de teste, e a rodada termina com uma demonstração de até 30 minutos, em que o validador usa a versão em um caso real e dá o retorno. O que ele pede entra na lista: se couber no termo, é priorizado para a rodada seguinte; se mudar prazo ou entrega, segue a regra de mudança (seção 2.1.6). Na demanda pequena, a entrega acontece no fim da única rodada."
-],
-[
-"p",
-"Critério de pronto.",
-"Uma versão só é considerada pronta quando cumpre quatro condições: funciona com dados reais, e não só com dados de teste; avisa no Slack quando falha, por uma automação de erro no n8n; tem todos os fluxos, bancos e aplicações em contas da Produtiva; e tem o manual de uso atualizado com o que mudou."
-],
-[
-"p",
-"Entrega e repasse.",
-"Na última semana, a ferramenta passa a operar com quem vai usá-la. O validador aceita a entrega com nota de 1 a 5; o dono da manutenção é registrado na matriz de alocação, com 1 ponto de carga; e o manual de uso e o critério de desativação, como três meses sem uso, são publicados (seção 2.1.6). Quem vai usar a ferramenta, seja o CS, o Comercial ou os gerentes de projetos, recebe um repasse online de 30 minutos, gravado, conduzido pelo consultor líder, com demonstração em um caso real e a mesma pergunta de preparo dos treinamentos de CIEP; média abaixo de 3,5 gera uma sessão de dúvidas de 30 minutos. A ferramenta só é anunciada no Slack depois do repasse."
-],
-[
-"p",
-"Acompanhamento e manutenção.",
-"Após duas semanas de uso, o líder repete a medição da linha de base e compara as horas economizadas, ou o indicador escolhido no termo, com a meta (seção 2.1.2). Depois, o dono da manutenção acompanha todo mês o uso, isto é, quantas vezes a ferramenta é executada, e as falhas avisadas no Slack; uma falha que impede o uso é tratada em até dois dias úteis. Na retrospectiva de cada batalha, cada ferramenta em operação recebe uma de três decisões: manter; melhorar, quando a economia fica abaixo da meta ou há pedidos recorrentes dos usuários, o que vira uma demanda pequena no funil; ou desativar, quando atinge o critério de desativação."
-],
-[
-"p",
-"Versionamento.",
-"Cada ferramenta tem número de versão no manual, com a mesma regra dos escopos: mudança de porte pequeno altera o segundo número, e de porte médio ou grande, o primeiro, com o registro do que mudou e por quê."
-],
-[
-"p",
-"Exemplo ilustrativo.",
-"Ampliar o agente de análise de grupos do CS é uma demanda média, de seis semanas. Na primeira, o líder alinha com o Gerente de CS o problema e a lista de funcionalidades, confirma que os dados dos clientes ficam em contas da Produtiva e começa a medir quanto tempo cada análise leva. Na primeira rodada, o agente passa a montar a análise de um grupo, testada pelo validador com um grupo real; na segunda, entra o que ele pediu, como o resumo enviado no Slack. Na sexta semana, o validador aceita a entrega, o dono e o manual são registrados e o CS recebe o repasse; duas semanas depois, o tempo por análise é comparado com a linha de base."
 ]
 ]
 }
